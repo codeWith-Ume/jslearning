@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js in head</title>
+    <script>
+        function myfunction(){
+            document.getElementById("demo").innerHTML = "Paragraph changed."
+        }
+    </script>
+</head>
+<body>
+    <h2>Demo js in head</h2>
+    <p id="demo">A paragraph</p>
+    <button type="button" onclick="myfunction()">Try it</button>
+
+    <h2>Demo in body</h2>
+    <p id="demo2">A paragraph</p>
+    <button type="button" onclick="myfunction2()">Tryy this too</button>
+    <script>
+        function myfunction2() {
+            document.getElementById("demo2").innerHTML = "Paragraph again changed"
+        }
+    </script>
+</body>
+</html>
