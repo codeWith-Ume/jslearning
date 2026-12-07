@@ -3,5 +3,8 @@
 // let myVariable = 42; // ReferenceError: myVariable is not defined
 // console.log(myVariable)
 
-let billion = 1e5;
-console.log(billion);
+// let billion = 1e5;
+// console.log(billion);
+
+console.log(isFinite("str"));
+console.log(isNaN(5));
