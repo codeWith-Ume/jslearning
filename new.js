@@ -185,7 +185,31 @@
 
 
 
+//custom error
 
+// class ValidationError extends Error {
+//     constructor(message) {
+//         super(message);
+//         this.name = "ValidationError";
+//     }
+// }
+
+// function registerUser(user) {
+//     if (!user.email) {
+//         throw new ValidationError("Email is required");
+//     }
+//     console.log("User Registered");
+// }
+
+// try {
+//   registerUser({ name: "Rohan" }); 
+// } catch (err) {
+//   if (err instanceof ValidationError) {
+//     console.log("Form Mistake:", err.message); 
+//   } else {
+//     console.log("Unexpected Crash:", err.message); 
+//   }
+// }
 
 
 
