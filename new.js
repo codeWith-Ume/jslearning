@@ -144,6 +144,50 @@
 // console.log(today.toLocaleDateString("en-IN"));
 
 
+//json.stringify
+// let student = {
+//   name: 'John',
+//   age: 30,
+//   isAdmin: false,
+//   courses: ['html', 'css', 'js'],
+//   spouse: null
+// };
+
+// let json = JSON.stringify(student);
+
+// console.log(typeof json); 
+
+// console.log(json);
+
+// const user = {
+//   name: "Aarav",
+//   password: "secretPassword123",
+//   city: "Korba",
+//   toJSON() {
+//     return {
+//       name: this.name,
+//       password: this.password,
+//       city: this.city
+//     };
+//   }
+// };
+
+// console.log(JSON.stringify(user));
+
+
+// const jsonString = '{"name":"Aarav","age":24,"isStudent":true}';
+
+
+// const user = JSON.parse(jsonString);
+
+// console.log(user.name); 
+// console.log(user.age);  
+
+
+
+
+
+
 
 
 
