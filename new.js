@@ -105,16 +105,45 @@
 //Creation
 
 //1st way
-let now = new Date();
-console.log(now)
+// let now = new Date();
+// console.log(now)
 
-//2nd way
-const specificDate = new Date("2026-12-08");
+// //2nd way
+// const specificDate = new Date("2026-12-08");
 
-//3rd way
-const customDate = new Date(2026, 11, 8, 10, 30, 0);
+// //3rd way
+// const customDate = new Date(2026, 11, 8, 10, 30, 0);
 
-//from milliseconds, I'll not do it.
+// //from milliseconds, I'll not do it.
+
+//getting date and time components
+// const d = new Date();
+
+// d.getFullYear(); // e.g., 2026 (always use getFullYear, not getYear)
+// d.getMonth();    // 0–11 (0 = Jan, 11 = Dec) -> add +1 for human month
+// d.getDate();     // 1–31 (day of the month)
+// d.getDay();      // 0–6 (0 = Sunday, 6 = Saturday)
+// d.getHours();    // 0–23
+// d.getMinutes();  // 0–59
+// d.getSeconds();  // 0–59
+// d.getTime();     // Milliseconds since Jan 1, 1970 (or use Date.now())
+
+
+//for modify we use .setDate
+// const date = new Date(2026, 11, 8); // Dec 8, 2026
+
+// // Add 5 days
+// date.setDate(date.getDate() + 5); // Automatically becomes Dec 13, 2026
+
+// // Add 30 days -> rolls over into January 2027 automatically
+// date.setDate(date.getDate() + 30);
+
+
+//indian
+// const today = new Date();
+// console.log(today.toLocaleDateString("en-IN"));
+
+
 
 
 
