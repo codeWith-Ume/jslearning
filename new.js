@@ -82,19 +82,24 @@
 
 //Nested destructuring
 
-const employee = {
-  id: 101,
-  name: "Riya",
-  address: {
-    city: "Korba",
-    state: "Chhattisgarh",
-    pin: 495677
-  }
-};
+// const employee = {
+//   id: 101,
+//   name: "Riya",
+//   address: {
+//     city: "Korba",
+//     state: "Chhattisgarh",
+//     pin: 495677
+//   }
+// };
 
-const { name, address: { city, pin } } = employee;
+// const { name, address: { city, pin } } = employee;
 
 
+//Smart function parameters
+
+function greetUser({ name = "Guest", role = "member" } = {}) {
+    console.log(name , role)
+}
 
 
 
