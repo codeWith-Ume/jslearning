@@ -6,5 +6,11 @@
 // let billion = 1e5;
 // console.log(billion);
 
-console.log(isFinite("str"));
-console.log(isNaN(5));
+// console.log(isFinite("str"));
+// console.log(isNaN(5));
+
+let fruits = ["Apple", "Orange", "Plum"];
+
+for (let fruit of fruits) {
+    console.log(fruit);
+}
