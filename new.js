@@ -33,7 +33,7 @@
 
 //Destructuring of Array
 
-let arr = ["JOHN", "SMITH"];
+// let arr = ["JOHN", "SMITH"];
 
 // let [firtName, surname] = arr;
 
@@ -50,7 +50,36 @@ let arr = ["JOHN", "SMITH"];
 // console.log(city)
 
 // ... rest operator
-let [...head] = arr;
-console.log(...head);
+// let [...head] = arr;
+// console.log(...head);
+
+//Destructuring of objects
+
+const user = {
+    name: "aarav",
+    age: 24,
+    city: "korba"
+};
+
+const { name, age , city } = user;
+
+console.log(name)
+console.log(city)
+console.log(age)
+
+//rename a variable using :
+
+const { name: userName } = user;
+console.log(userName);
+
+//setting default value
+const { role = "Member" } = user;
+console.log(role);
+
+// rest operator
+const { anything, ...otherDetails } = user;
+console.log(otherDetails); 
+
+
 
 
