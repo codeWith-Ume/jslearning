@@ -55,30 +55,45 @@
 
 //Destructuring of objects
 
-const user = {
-    name: "aarav",
-    age: 24,
-    city: "korba"
+// const user = {
+//     name: "aarav",
+//     age: 24,
+//     city: "korba"
+// };
+
+// const { name, age , city } = user;
+
+// console.log(name)
+// console.log(city)
+// console.log(age)
+
+// //rename a variable using :
+
+// const { name: userName } = user;
+// console.log(userName);
+
+// //setting default value
+// const { role = "Member" } = user;
+// console.log(role);
+
+// // rest operator
+// const { anything, ...otherDetails } = user;
+// console.log(otherDetails); 
+
+//Nested destructuring
+
+const employee = {
+  id: 101,
+  name: "Riya",
+  address: {
+    city: "Korba",
+    state: "Chhattisgarh",
+    pin: 495677
+  }
 };
 
-const { name, age , city } = user;
+const { name, address: { city, pin } } = employee;
 
-console.log(name)
-console.log(city)
-console.log(age)
-
-//rename a variable using :
-
-const { name: userName } = user;
-console.log(userName);
-
-//setting default value
-const { role = "Member" } = user;
-console.log(role);
-
-// rest operator
-const { anything, ...otherDetails } = user;
-console.log(otherDetails); 
 
 
 
