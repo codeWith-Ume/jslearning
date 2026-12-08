@@ -9,8 +9,24 @@
 // console.log(isFinite("str"));
 // console.log(isNaN(5));
 
-let fruits = ["Apple", "Orange", "Plum"];
+// let fruits = ["Apple", "Orange", "Plum"];
 
-for (let fruit of fruits) {
-    console.log(fruit);
-}
+// for (let fruit of fruits) {
+//     console.log(fruit);
+// }
+
+// let salaries = {
+//     "John" : 100,
+//     "Pete" : 300,
+//     "Mary" : 250
+// };
+
+
+// //Loop over the values
+
+// for (let value of Object.values(salaries)) {
+//     console.log(value);
+// }
+// console.log (Object.keys(salaries))
+// console.log (Object.values(salaries))
+// console.log (Object.entries(salaries))
