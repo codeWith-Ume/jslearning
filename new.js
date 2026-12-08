@@ -30,3 +30,27 @@
 // console.log (Object.keys(salaries))
 // console.log (Object.values(salaries))
 // console.log (Object.entries(salaries))
+
+//Destructuring of Array
+
+let arr = ["JOHN", "SMITH"];
+
+// let [firtName, surname] = arr;
+
+// console.log(firtName);
+
+// // skip items
+
+// [surname] = arr;
+
+// //set default
+
+// [firstName, surname, city = "Raigarh"] = arr;
+
+// console.log(city)
+
+// ... rest operator
+let [...head] = arr;
+console.log(...head);
+
+
