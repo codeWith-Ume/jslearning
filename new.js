@@ -97,9 +97,24 @@
 
 //Smart function parameters
 
-function greetUser({ name = "Guest", role = "member" } = {}) {
-    console.log(name , role)
-}
+// function greetUser({ name = "Guest", role = "member" } = {}) {
+//     console.log(name , role)
+// }
+
+//Date and time 
+//Creation
+
+//1st way
+let now = new Date();
+console.log(now)
+
+//2nd way
+const specificDate = new Date("2026-12-08");
+
+//3rd way
+const customDate = new Date(2026, 11, 8, 10, 30, 0);
+
+//from milliseconds, I'll not do it.
 
 
 
